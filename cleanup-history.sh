@@ -5,6 +5,9 @@
 # Rewrites git history to remove all commits that add/remove pr-{number} folders
 # for PRs that are no longer open in lumapps/design-system.
 #
+# Also detects pr-{number}/ folders still present on disk for closed/merged PRs
+# that were never properly removed, and cleans those up too.
+#
 # Uses git-filter-repo to cleanly rewrite history (install: brew install git-filter-repo).
 #
 # Usage:
@@ -49,12 +52,36 @@ echo ""
 
 # Step 2: Get all PR numbers referenced in git history
 echo "Scanning git history for PR references..."
-ALL_PR_NUMBERS=$(git log --format="%s" | sed -n 's/.*PR #\([0-9]*\).*/\1/p' | sort -un)
+HISTORY_PR_NUMBERS=$(git log --format="%s" | sed -n 's/.*PR #\([0-9]*\).*/\1/p' | sort -un)
 
-echo "All PRs in history: $(echo "$ALL_PR_NUMBERS" | tr '\n' ' ')"
+echo "PRs referenced in commit messages: $(echo "$HISTORY_PR_NUMBERS" | tr '\n' ' ')"
+
+# Step 2b: Scan the working tree for existing pr-{number}/ folders
+# This catches folders for closed/merged PRs that were never properly removed
+echo "Scanning working tree for pr-{number}/ folders..."
+TREE_PR_NUMBERS=""
+for dir in pr-*/; do
+    if [[ -d "$dir" ]]; then
+        num="${dir#pr-}"
+        num="${num%/}"
+        if [[ "$num" =~ ^[0-9]+$ ]]; then
+            TREE_PR_NUMBERS="$TREE_PR_NUMBERS $num"
+        fi
+    fi
+done 2>/dev/null
+TREE_PR_NUMBERS=$(echo "$TREE_PR_NUMBERS" | xargs)
+
+if [[ -n "$TREE_PR_NUMBERS" ]]; then
+    echo "PRs with folders on disk: $TREE_PR_NUMBERS"
+fi
+
+# Combine both sources and deduplicate
+ALL_PR_NUMBERS=$(printf '%s\n' $HISTORY_PR_NUMBERS $TREE_PR_NUMBERS | sort -un)
+
+echo "All PRs (history + disk): $(echo "$ALL_PR_NUMBERS" | tr '\n' ' ')"
 echo ""
 
-# Step 3: Determine which PRs are closed (in history but not open)
+# Step 3: Determine which PRs are closed (in history/on disk but not open)
 CLOSED_PRS=""
 for pr in $ALL_PR_NUMBERS; do
     if ! echo "$OPEN_PRS" | grep -qx "$pr"; then
@@ -64,14 +91,14 @@ done
 CLOSED_PRS=$(echo "$CLOSED_PRS" | xargs)
 
 if [[ -z "$CLOSED_PRS" ]]; then
-    echo "No closed PRs found in history. Nothing to clean up."
+    echo "No closed PRs found in history or on disk. Nothing to clean up."
     exit 0
 fi
 
 echo "Closed PRs to remove from history: $CLOSED_PRS"
 echo ""
 
-# Step 4: Build a grep pattern matching closed PR numbers
+# Step 4: Build a grep pattern matching closed PR numbers in commit messages
 GREP_PATTERN=""
 for pr in $CLOSED_PRS; do
     if [[ -n "$GREP_PATTERN" ]]; then
@@ -80,26 +107,44 @@ for pr in $CLOSED_PRS; do
     GREP_PATTERN="${GREP_PATTERN}PR #${pr}\([^0-9]\|$\)"
 done
 
-# Step 5: List commits to drop
-COMMITS_TO_DROP=$(git log --oneline | grep "$GREP_PATTERN" || true)
-DROP_COUNT=$(echo "$COMMITS_TO_DROP" | grep -c . || echo 0)
+# Step 5: List commits to drop and folders to remove
+COMMITS_TO_DROP=""
+DROP_COUNT=0
+if [[ -n "$GREP_PATTERN" ]]; then
+    COMMITS_TO_DROP=$(git log --oneline | grep "$GREP_PATTERN" || true)
+    DROP_COUNT=$(echo "$COMMITS_TO_DROP" | grep -c . || echo 0)
+fi
 TOTAL_COMMITS=$(git log --oneline | wc -l | xargs)
 
-echo "Total commits in history: $TOTAL_COMMITS"
-echo "Commits to drop: $DROP_COUNT"
-echo "Commits to keep: $((TOTAL_COMMITS - DROP_COUNT))"
+# Check for closed PR folders still on disk
+STALE_FOLDERS=""
+for pr in $CLOSED_PRS; do
+    if [[ -d "pr-${pr}" ]]; then
+        STALE_FOLDERS="$STALE_FOLDERS pr-${pr}/"
+    fi
+done
+STALE_FOLDERS=$(echo "$STALE_FOLDERS" | xargs)
 
-if [[ "$DROP_COUNT" -eq 0 ]]; then
-    echo "No commits to drop. Nothing to do."
+echo "Total commits in history: $TOTAL_COMMITS"
+echo "Commits to drop (by message): $DROP_COUNT"
+echo "Commits to keep: $((TOTAL_COMMITS - DROP_COUNT))"
+if [[ -n "$STALE_FOLDERS" ]]; then
+    echo "Stale PR folders on disk: $STALE_FOLDERS"
+fi
+
+if [[ "$DROP_COUNT" -eq 0 && -z "$STALE_FOLDERS" ]]; then
+    echo "No commits to drop and no stale folders. Nothing to do."
     exit 0
 fi
 
-echo ""
-echo "Commits that will be REMOVED:"
-echo "$COMMITS_TO_DROP"
-echo ""
-echo "Commits that will be KEPT:"
-git log --oneline | grep -v "$GREP_PATTERN"
+if [[ "$DROP_COUNT" -gt 0 ]]; then
+    echo ""
+    echo "Commits that will be REMOVED:"
+    echo "$COMMITS_TO_DROP"
+    echo ""
+    echo "Commits that will be KEPT:"
+    git log --oneline | grep -v "$GREP_PATTERN"
+fi
 echo ""
 
 if $DRY_RUN; then
