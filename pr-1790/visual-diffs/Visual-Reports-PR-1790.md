@@ -1,11 +1,17 @@
 [PR#1790](https://github.com/lumapps/design-system/pull/1790)
 
-<h2>@lumx/react — 2 difference(s), 15 deleted</h2>
+<h2>@lumx/react — 3 difference(s)</h2>
 
 <h3>Differences</h3>
 
 <details>
-<summary><strong>components > select-text-field > SelectTextField</strong> (2)</summary>
+<summary><strong>components > select-text-field > SelectTextField</strong> (3)</summary>
+
+<strong>error-state-@1x</strong>
+
+| Baseline | Current | Diff |
+| --- | --- | --- |
+| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/error-state-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/error-state-@1x/baseline.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/error-state-@1x/current.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/error-state-@1x/current.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/error-state-@1x/diff.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/error-state-@1x/diff.png" width="265" /></a> |
 
 <strong>with-error-@1x</strong>
 
@@ -21,130 +27,8 @@
 
 </details>
 
-<h3>Deleted Screenshots</h3>
-
 <details>
-<summary><strong>components > select-button > SelectButton</strong> (1)</summary>
-
-<strong>custom-render-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-button/SelectButton/custom-render-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-button/SelectButton/custom-render-@1x/baseline.png" width="162" /></a> |
-
-</details>
-
-<details>
-<summary><strong>components > select-text-field > SelectTextField</strong> (1)</summary>
-
-<strong>custom-render-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/custom-render-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/select-text-field/SelectTextField/custom-render-@1x/baseline.png" width="300" /></a> |
-
-</details>
-
-<details>
-<summary><strong>components > time-picker-field > TimePickerField</strong> (8)</summary>
-
-<strong>default-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/default-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/default-@1x/baseline.png" width="265" /></a> |
-
-<strong>disabled-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/disabled-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/disabled-@1x/baseline.png" width="300" /></a> |
-
-<strong>french-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/french-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/french-@1x/baseline.png" width="293" /></a> |
-
-<strong>step-15-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/step-15-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/step-15-@1x/baseline.png" width="265" /></a> |
-
-<strong>with-bounds-mode-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-bounds-mode-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-bounds-mode-@1x/baseline.png" width="293" /></a> |
-
-<strong>with-max-time-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-max-time-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-max-time-@1x/baseline.png" width="265" /></a> |
-
-<strong>with-min-time-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-min-time-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-min-time-@1x/baseline.png" width="265" /></a> |
-
-<strong>with-value-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-value-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/time-picker-field/TimePickerField/with-value-@1x/baseline.png" width="293" /></a> |
-
-</details>
-
-<details>
-<summary><strong>stories > demos-generated > select-button</strong> (1)</summary>
-
-<strong>custom-trigger-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/select-button/custom-trigger-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/select-button/custom-trigger-@1x/baseline.png" width="300" /></a> |
-
-</details>
-
-<details>
-<summary><strong>stories > demos-generated > select-text-field</strong> (1)</summary>
-
-<strong>custom-render-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/select-text-field/custom-render-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/select-text-field/custom-render-@1x/baseline.png" width="300" /></a> |
-
-</details>
-
-<details>
-<summary><strong>stories > demos-generated > time-picker-field</strong> (3)</summary>
-
-<strong>bounds-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/time-picker-field/bounds-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/time-picker-field/bounds-@1x/baseline.png" width="293" /></a> |
-
-<strong>default-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/time-picker-field/default-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/time-picker-field/default-@1x/baseline.png" width="265" /></a> |
-
-<strong>locale-@1x</strong>
-
-| Previous |
-| --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/time-picker-field/locale-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/stories/demos-generated/time-picker-field/locale-@1x/baseline.png" width="293" /></a> |
-
-</details>
-
-<details>
-<summary><h3>Unchanged Screenshots</h3> (594)</summary>
+<summary><h3>Unchanged Screenshots</h3> (608)</summary>
 
 [Download all unchanged screenshots (.zip)](https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react-unchanged.zip)
 
@@ -201,8 +85,8 @@
 - <strong>components > progress > ProgressLinear</strong>: default-@1x
 - <strong>components > radio-button > RadioButton</strong>: default-@1x, disabled-@1x, label-and-helper-@1x
 - <strong>components > radio-button > RadioGroup</strong>: simple-@1x
-- <strong>components > select-button > SelectButton</strong>: default-@1x, disabled-@1x, error-state-@1x, label-display-modes-@1x, loading-@1x, loading-more-@1x, multiple-selection-@1x, multiple-with-preselected-@1x, with-descriptions-@1x, with-nb-option-message-@1x, with-sections-@1x, with-selected-value-@1x
-- <strong>components > select-text-field > SelectTextField</strong>: default-@1x, disabled-@1x, error-state-@1x, loading-@1x, loading-more-@1x, multiple-disabled-@1x, multiple-selection-@1x, multiple-with-many-chips-@1x, multiple-with-preselected-@1x, no-clear-button-@1x, with-creatable-options-render-@1x, with-descriptions-@1x, with-icon-@1x, with-sections-@1x, with-selected-value-@1x
+- <strong>components > select-button > SelectButton</strong>: custom-render-@1x, default-@1x, disabled-@1x, error-state-@1x, label-display-modes-@1x, loading-@1x, loading-more-@1x, multiple-selection-@1x, multiple-with-preselected-@1x, with-descriptions-@1x, with-nb-option-message-@1x, with-sections-@1x, with-selected-value-@1x
+- <strong>components > select-text-field > SelectTextField</strong>: custom-render-@1x, default-@1x, disabled-@1x, loading-@1x, loading-more-@1x, multiple-disabled-@1x, multiple-selection-@1x, multiple-with-many-chips-@1x, multiple-with-preselected-@1x, no-clear-button-@1x, with-creatable-options-render-@1x, with-descriptions-@1x, with-icon-@1x, with-sections-@1x, with-selected-value-@1x
 - <strong>components > select > Select</strong>: disabled-select-@1x, select-success-@1x, select-with-another-field-@1x, select-with-chip-variant-@1x, select-with-clear-button-@1x, select-with-error-@1x, select-with-helper-@1x, select-with-no-data-@1x, simple-select-@1x, simple-select-with-infinite-scroll-@1x
 - <strong>components > select > SelectMultiple</strong>: chips-custom-select-multiple-@1x, chips-select-multiple-@1x, default-select-multiple-@1x, disabled-select-multiple-@1x, select-multiple-with-no-data-@1x, select-within-a-dialog-@1x
 - <strong>components > side-navigation > SideNavigation</strong>: close-mode-hide-@1x, simple-@1x, with-3-levels-@1x, with-3-levels-and-icons-@1x, with-3-levels-and-multi-actions-@1x
@@ -223,6 +107,7 @@
 - <strong>components > text-field > TextField</strong>: clearable-@1x, custom-label-and-helper-@1x, default-@1x, disabled-@1x, error-@1x, label-and-helper-@1x, max-length-@1x, number-field-@1x, placeholder-@1x, textarea-field-@1x, valid-@1x, with-after-element-@1x, with-chips-@1x
 - <strong>components > text > Text</strong>: all-colors-@1x, all-typography-@1x, all-white-space-@1x, base-@1x, long-text-@1x, no-wrap-@1x, truncate-@1x, truncate-multiline-@1x, with-icon-@1x, with-icon-and-explicit-spaces-@1x
 - <strong>components > thumbnail > Thumbnail</strong>: as-button-@1x, as-custom-link-@1x, as-link-@1x, error-fallback-@1x, fill-height-and-ratio-@1x, focus-point-horizontal-@1x, focus-point-vertical-@1x, is-loading-@1x, object-fit-@1x, original-@1x, simple-@1x, square-@1x, vertical-@1x, wide-@1x, with-badge-@1x, with-svg-images-@1x, without-source-@1x
+- <strong>components > time-picker-field > TimePickerField</strong>: default-@1x, disabled-@1x, french-@1x, step-15-@1x, with-bounds-mode-@1x, with-max-time-@1x, with-min-time-@1x, with-value-@1x
 - <strong>components > toolbar > Toolbar</strong>: default-@1x, with-after-@1x, with-all-@1x, with-before-@1x
 - <strong>components > tooltip > Tooltip</strong>: close-mode-hide-@1x, force-open-@1x, multiline-tooltip-@1x, on-a-button-@1x, on-a-disabled-button-@1x
 - <strong>components > uploader > Uploader</strong>: file-input-@1x, ratio-and-size-@1x, variants-@1x, with-label-@1x, with-label-and-icon-@1x
@@ -265,8 +150,8 @@
 - <strong>stories > demos-generated > progress-tracker</strong>: default-@1x, error-@1x, helper-@1x, states-@1x
 - <strong>stories > demos-generated > radio-button</strong>: default-@1x
 - <strong>stories > demos-generated > select</strong>: single-selection-@1x
-- <strong>stories > demos-generated > select-button</strong>: default-@1x, list-states-@1x, multiple-selection-@1x, with-descriptions-and-sections-@1x
-- <strong>stories > demos-generated > select-text-field</strong>: empty-@1x, list-error-@1x, loading-@1x, loading-more-@1x, multiple-selection-@1x, single-selection-@1x, with-sections-@1x
+- <strong>stories > demos-generated > select-button</strong>: custom-trigger-@1x, default-@1x, list-states-@1x, multiple-selection-@1x, with-descriptions-and-sections-@1x
+- <strong>stories > demos-generated > select-text-field</strong>: custom-render-@1x, empty-@1x, list-error-@1x, loading-@1x, loading-more-@1x, multiple-selection-@1x, single-selection-@1x, with-sections-@1x
 - <strong>stories > demos-generated > side-navigation</strong>: default-@1x, emphasis-@1x, nested-items-@1x, states-@1x, with-icon-@1x
 - <strong>stories > demos-generated > skeleton</strong>: animation-and-style-@1x, circle-@1x, rectangle-@1x, typography-@1x
 - <strong>stories > demos-generated > slider</strong>: default-@1x, precision-@1x, step-@1x, without-min-and-max-labels-@1x
@@ -278,6 +163,7 @@
 - <strong>stories > demos-generated > text</strong>: color-and-typography-@1x, default-@1x, text-wrap-and-overflow-@1x
 - <strong>stories > demos-generated > text-field</strong>: chips-@1x, default-@1x, has-error-@1x, helper-@1x, icon-@1x, is-clearable-@1x, is-disabled-@1x, is-required-@1x, is-valid-@1x, max-length-@1x, number-@1x, placeholder-@1x, textarea-@1x, textarea-invalid-@1x, textarea-valid-@1x
 - <strong>stories > demos-generated > thumbnail</strong>: error-state-@1x, error-state-fallback-@1x, loading-state-@1x, ratios-@1x, ratios-contain-@1x, sizes-@1x, sizes-ratios-and-variants-combined-@1x, variants-@1x
+- <strong>stories > demos-generated > time-picker-field</strong>: bounds-@1x, default-@1x, locale-@1x
 - <strong>stories > demos-generated > toolbar</strong>: contextual-icon-button-@1x, default-@1x, dialog-toolbar-@1x, file-list-widget-@1x, media-picker-toolbar-@1x
 - <strong>stories > demos-generated > tooltip</strong>: default-@1x, placement-@1x
 - <strong>stories > demos-generated > typography</strong>: default-@1x
@@ -457,4 +343,4 @@
 
 ---
 
-[Download artifacts](https://github.com/lumapps/design-system/actions/runs/36893199782)
+[Download artifacts](https://github.com/lumapps/design-system/actions/runs/36901318423)
