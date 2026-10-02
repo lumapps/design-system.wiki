@@ -343,4 +343,4 @@
 
 ---
 
-[Download artifacts](https://github.com/lumapps/design-system/actions/runs/36907542377)
+[Download artifacts](https://github.com/lumapps/design-system/actions/runs/36977535493)
