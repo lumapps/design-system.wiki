@@ -1,19 +1,8 @@
 [PR#1790](https://github.com/lumapps/design-system/pull/1790)
 
-<h2>@lumx/react — 3 difference(s)</h2>
+<h2>@lumx/react — 2 difference(s)</h2>
 
 <h3>Differences</h3>
-
-<details>
-<summary><strong>components > combobox > Combobox</strong> (1)</summary>
-
-<strong>combobox-with-error-state-@1x</strong>
-
-| Baseline | Current | Diff |
-| --- | --- | --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/combobox/Combobox/combobox-with-error-state-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/combobox/Combobox/combobox-with-error-state-@1x/baseline.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/combobox/Combobox/combobox-with-error-state-@1x/current.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/combobox/Combobox/combobox-with-error-state-@1x/current.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/combobox/Combobox/combobox-with-error-state-@1x/diff.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react/components/combobox/Combobox/combobox-with-error-state-@1x/diff.png" width="265" /></a> |
-
-</details>
 
 <details>
 <summary><strong>components > select-text-field > SelectTextField</strong> (2)</summary>
@@ -33,7 +22,7 @@
 </details>
 
 <details>
-<summary><h3>Unchanged Screenshots</h3> (608)</summary>
+<summary><h3>Unchanged Screenshots</h3> (609)</summary>
 
 [Download all unchanged screenshots (.zip)](https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/react-unchanged.zip)
 
@@ -51,7 +40,7 @@
 - <strong>components > chip > Chip</strong>: chip-button-@1x, chip-link-@1x, color-variants-@1x, default-@1x, disabled-@1x, selected-variants-@1x, theming-@1x, with-after-and-before-@1x
 - <strong>components > chip > ChipGroup</strong>: default-@1x, small-@1x
 - <strong>components > chip > SelectionChipGroup</strong>: constrained-space-@1x, custom-render-@1x, default-@1x, disabled-@1x, empty-@1x, in-text-field-@1x, individually-disabled-@1x
-- <strong>components > combobox > Combobox</strong>: combobox-with-avatar-loading-@1x, combobox-with-button-@1x, combobox-with-empty-state-@1x, combobox-with-filtered-sections-@1x, combobox-with-link-options-@1x, combobox-with-load-more-@1x, combobox-with-loading-@1x, combobox-with-option-more-info-@1x, combobox-with-option-tooltips-@1x, combobox-with-section-@1x, combobox-with-section-loading-@1x, combobox-with-subcomponents-@1x, grid-combobox-with-button-@1x, grid-combobox-with-input-@1x
+- <strong>components > combobox > Combobox</strong>: combobox-with-avatar-loading-@1x, combobox-with-button-@1x, combobox-with-empty-state-@1x, combobox-with-error-state-@1x, combobox-with-filtered-sections-@1x, combobox-with-link-options-@1x, combobox-with-load-more-@1x, combobox-with-loading-@1x, combobox-with-option-more-info-@1x, combobox-with-option-tooltips-@1x, combobox-with-section-@1x, combobox-with-section-loading-@1x, combobox-with-subcomponents-@1x, grid-combobox-with-button-@1x, grid-combobox-with-input-@1x
 - <strong>components > comment-block > CommentBlock</strong>: full-featured-@1x, minimal-@1x, relevant-@1x, thread-@1x
 - <strong>components > date-picker > DatePicker</strong>: default-@1x, locales-variations-@1x, theming-@1x
 - <strong>components > date-picker > DatePickerField</strong>: default-@1x, default-month-@1x, default-value-@1x, disabled-@1x, error-@1x, label-placeholder-and-helper-@1x, restricted-@1x, restricted-empty-@1x
@@ -180,18 +169,34 @@
 
 
 ---
-<h2>@lumx/vue — 3 difference(s)</h2>
+<h2>@lumx/vue — 4 difference(s)</h2>
 
 <h3>Differences</h3>
 
 <details>
-<summary><strong>components > select-text-field > SelectTextField</strong> (3)</summary>
+<summary><strong>components > combobox > Combobox</strong> (1)</summary>
+
+<strong>combobox-with-error-state-@1x</strong>
+
+| Baseline | Current | Diff |
+| --- | --- | --- |
+| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/combobox/Combobox/combobox-with-error-state-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/combobox/Combobox/combobox-with-error-state-@1x/baseline.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/combobox/Combobox/combobox-with-error-state-@1x/current.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/combobox/Combobox/combobox-with-error-state-@1x/current.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/combobox/Combobox/combobox-with-error-state-@1x/diff.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/combobox/Combobox/combobox-with-error-state-@1x/diff.png" width="265" /></a> |
+
+</details>
+
+<details>
+<summary><strong>components > select-button > SelectButton</strong> (1)</summary>
 
 <strong>error-state-@1x</strong>
 
 | Baseline | Current | Diff |
 | --- | --- | --- |
-| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/baseline.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/current.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/current.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/diff.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/diff.png" width="265" /></a> |
+| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-button/SelectButton/error-state-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-button/SelectButton/error-state-@1x/baseline.png" width="177" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-button/SelectButton/error-state-@1x/current.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-button/SelectButton/error-state-@1x/current.png" width="177" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-button/SelectButton/error-state-@1x/diff.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue/components/select-button/SelectButton/error-state-@1x/diff.png" width="177" /></a> |
+
+</details>
+
+<details>
+<summary><strong>components > select-text-field > SelectTextField</strong> (2)</summary>
 
 <strong>with-error-@1x</strong>
 
@@ -208,7 +213,7 @@
 </details>
 
 <details>
-<summary><h3>Unchanged Screenshots</h3> (488)</summary>
+<summary><h3>Unchanged Screenshots</h3> (487)</summary>
 
 [Download all unchanged screenshots (.zip)](https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1790/visual-diffs/vue-unchanged.zip)
 
@@ -224,7 +229,7 @@
 - <strong>components > chip > Chip</strong>: chip-button-@1x, chip-link-@1x, color-variants-@1x, default-@1x, disabled-@1x, selected-variants-@1x, theming-@1x, with-after-and-before-@1x
 - <strong>components > chip > ChipGroup</strong>: default-@1x, small-@1x
 - <strong>components > chip > SelectionChipGroup</strong>: constrained-space-@1x, custom-render-@1x, default-@1x, disabled-@1x, empty-@1x, in-text-field-@1x, individually-disabled-@1x
-- <strong>components > combobox > Combobox</strong>: combobox-with-avatar-loading-@1x, combobox-with-button-@1x, combobox-with-empty-state-@1x, combobox-with-error-state-@1x, combobox-with-filtered-sections-@1x, combobox-with-link-options-@1x, combobox-with-load-more-@1x, combobox-with-loading-@1x, combobox-with-option-more-info-@1x, combobox-with-option-tooltips-@1x, combobox-with-section-@1x, combobox-with-section-loading-@1x, combobox-with-subcomponents-@1x, grid-combobox-with-button-@1x, grid-combobox-with-input-@1x
+- <strong>components > combobox > Combobox</strong>: combobox-with-avatar-loading-@1x, combobox-with-button-@1x, combobox-with-empty-state-@1x, combobox-with-filtered-sections-@1x, combobox-with-link-options-@1x, combobox-with-load-more-@1x, combobox-with-loading-@1x, combobox-with-option-more-info-@1x, combobox-with-option-tooltips-@1x, combobox-with-section-@1x, combobox-with-section-loading-@1x, combobox-with-subcomponents-@1x, grid-combobox-with-button-@1x, grid-combobox-with-input-@1x
 - <strong>components > dialog > Dialog</strong>: default-@1x, force-divider-@1x, loading-@1x, long-content-@1x, non-modal-@1x, prevent-auto-close-@1x, prevent-close-on-click-@1x, prevent-close-on-escape-@1x, with-confirm-close-@1x, with-header-footer-@1x, with-header-footer-children-@1x
 - <strong>components > dialog > DialogHeading</strong>: custom-typography-@1x, default-@1x
 - <strong>components > divider > Divider</strong>: default-@1x
@@ -256,8 +261,8 @@
 - <strong>components > progress > ProgressLinear</strong>: default-@1x
 - <strong>components > radio-button > RadioButton</strong>: default-@1x, disabled-@1x, label-and-helper-@1x
 - <strong>components > radio-button > RadioGroup</strong>: simple-@1x
-- <strong>components > select-button > SelectButton</strong>: custom-render-@1x, default-@1x, disabled-@1x, error-state-@1x, label-display-modes-@1x, loading-@1x, loading-more-@1x, multiple-selection-@1x, multiple-with-preselected-@1x, with-descriptions-@1x, with-nb-option-message-@1x, with-sections-@1x, with-selected-value-@1x
-- <strong>components > select-text-field > SelectTextField</strong>: custom-render-@1x, default-@1x, disabled-@1x, loading-@1x, loading-more-@1x, multiple-disabled-@1x, multiple-selection-@1x, multiple-with-many-chips-@1x, multiple-with-preselected-@1x, multiple-with-search-@1x, no-clear-button-@1x, with-creatable-options-@1x, with-descriptions-@1x, with-icon-@1x, with-search-@1x, with-sections-@1x, with-selected-value-@1x
+- <strong>components > select-button > SelectButton</strong>: custom-render-@1x, default-@1x, disabled-@1x, label-display-modes-@1x, loading-@1x, loading-more-@1x, multiple-selection-@1x, multiple-with-preselected-@1x, with-descriptions-@1x, with-nb-option-message-@1x, with-sections-@1x, with-selected-value-@1x
+- <strong>components > select-text-field > SelectTextField</strong>: custom-render-@1x, default-@1x, disabled-@1x, error-state-@1x, loading-@1x, loading-more-@1x, multiple-disabled-@1x, multiple-selection-@1x, multiple-with-many-chips-@1x, multiple-with-preselected-@1x, multiple-with-search-@1x, no-clear-button-@1x, with-creatable-options-@1x, with-descriptions-@1x, with-icon-@1x, with-search-@1x, with-sections-@1x, with-selected-value-@1x
 - <strong>components > skeleton > SkeletonCircle</strong>: all-color-@1x, all-size-@1x
 - <strong>components > skeleton > SkeletonRectangle</strong>: all-colors-@1x, all-ratios-@1x, all-size-@1x, all-variants-@1x
 - <strong>components > skeleton > SkeletonTypography</strong>: all-colors-@1x, text-typography-@1x, width-variations-@1x
@@ -354,4 +359,4 @@
 
 ---
 
-[Download artifacts](https://github.com/lumapps/design-system/actions/runs/37005760444)
+[Download artifacts](https://github.com/lumapps/design-system/actions/runs/37007314750)
