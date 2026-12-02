@@ -670,4 +670,4 @@
 
 ---
 
-[Download artifacts](https://github.com/lumapps/design-system/actions/runs/46880964585)
+[Download artifacts](https://github.com/lumapps/design-system/actions/runs/46908223043)
