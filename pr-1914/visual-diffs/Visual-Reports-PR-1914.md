@@ -4,10 +4,23 @@
 
 
 ---
-<h2>@lumx/vue — No changes</h2>
+<h2>@lumx/vue — 1 difference(s)</h2>
+
+<h3>Differences</h3>
 
 <details>
-<summary><h3>Unchanged Screenshots</h3> (521)</summary>
+<summary><strong>components > select-text-field > SelectTextField</strong> (1)</summary>
+
+<strong>error-state-@1x</strong>
+
+| Baseline | Current | Diff |
+| --- | --- | --- |
+| <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1914/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/baseline.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1914/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/baseline.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1914/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/current.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1914/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/current.png" width="265" /></a> | <a href="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1914/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/diff.png"><img src="https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1914/visual-diffs/vue/components/select-text-field/SelectTextField/error-state-@1x/diff.png" width="265" /></a> |
+
+</details>
+
+<details>
+<summary><h3>Unchanged Screenshots</h3> (520)</summary>
 
 [Download all unchanged screenshots (.zip)](https://raw.githubusercontent.com/wiki/lumapps/design-system/pr-1914/visual-diffs/vue-unchanged.zip)
 
@@ -56,7 +69,7 @@
 - <strong>components > radio-button > RadioButton</strong>: default-@1x, disabled-@1x, label-and-helper-@1x
 - <strong>components > radio-button > RadioGroup</strong>: simple-@1x
 - <strong>components > select-button > SelectButton</strong>: custom-render-@1x, default-@1x, disabled-@1x, error-state-@1x, label-display-modes-@1x, loading-@1x, loading-more-@1x, multiple-selection-@1x, multiple-with-preselected-@1x, with-descriptions-@1x, with-nb-option-message-@1x, with-sections-@1x, with-selected-value-@1x
-- <strong>components > select-text-field > SelectTextField</strong>: custom-render-@1x, default-@1x, disabled-@1x, error-state-@1x, inline-@1x, loading-@1x, loading-more-@1x, multiple-disabled-@1x, multiple-selection-@1x, multiple-with-before-element-@1x, multiple-with-many-chips-@1x, multiple-with-preselected-@1x, multiple-with-search-@1x, no-clear-button-@1x, with-before-element-@1x, with-creatable-options-@1x, with-descriptions-@1x, with-error-@1x, with-helper-@1x, with-icon-@1x, with-search-@1x, with-sections-@1x, with-selected-value-@1x
+- <strong>components > select-text-field > SelectTextField</strong>: custom-render-@1x, default-@1x, disabled-@1x, inline-@1x, loading-@1x, loading-more-@1x, multiple-disabled-@1x, multiple-selection-@1x, multiple-with-before-element-@1x, multiple-with-many-chips-@1x, multiple-with-preselected-@1x, multiple-with-search-@1x, no-clear-button-@1x, with-before-element-@1x, with-creatable-options-@1x, with-descriptions-@1x, with-error-@1x, with-helper-@1x, with-icon-@1x, with-search-@1x, with-sections-@1x, with-selected-value-@1x
 - <strong>components > skeleton > SkeletonCircle</strong>: all-color-@1x, all-size-@1x
 - <strong>components > skeleton > SkeletonRectangle</strong>: all-colors-@1x, all-ratios-@1x, all-size-@1x, all-variants-@1x
 - <strong>components > skeleton > SkeletonTypography</strong>: all-colors-@1x, text-typography-@1x, width-variations-@1x
@@ -131,4 +144,4 @@
 
 ---
 
-[Download artifacts](https://github.com/lumapps/design-system/actions/runs/47820089702)
+[Download artifacts](https://github.com/lumapps/design-system/actions/runs/47821919063)
